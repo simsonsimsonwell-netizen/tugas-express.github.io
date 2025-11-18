@@ -1,0 +1,37 @@
+
+GET http://localhost:3000/mahasiswa
+Content-Type: application/json
+
+#########
+POST http://localhost:3000/mahasiswa
+Content-Type: application/json
+
+{
+    "id":"1",
+    "nama":"simson",
+    "nim":"09523",
+    "jurusan":"pertaniam",
+    "semester":"1"
+}
+
+#########
+#Get satu data
+GET http://localhost:3000/mahasiswa/
+Content-Type: application/json
+
+#########
+#Update data
+PUT http://localhost:3000/mahasiswa/
+Content-Type: application/json
+
+{
+    "id":"2",
+    "nama":"hansison",
+    "nim":"99999",
+    "jurusan":"kedokteran",
+    "semester":"2"
+}
+#########
+#Delete data
+DELETE http://localhost:3000/mahasiswa/
+Content-Type: application/json
